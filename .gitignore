@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/*.toml
+
+# Logs / runtime
+*.log
+*.tmp
+*.bak
+*.swp
+
+# PDFs e outputs gerados
+*.pdf
+
+# Imagens sensíveis (se tiver logo oficial e você não quiser versionar)
+# logo.png
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
